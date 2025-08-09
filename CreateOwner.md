@@ -21,7 +21,7 @@
 ## 📥 Response Body
 
 ### 201 - Created  
-Same as **GetOwner** response.
+Same as [ViewOwner](https://github.com/kevin0018/Huellas/wiki/ViewOwner) response.
 
 ### 400 - Bad Request
 
