@@ -37,8 +37,7 @@
 | email         | string        | 1         | Email                        |
 | type          | string        | 1         | Owner                        |
 
-
-## 📡 Responses
+## ✅ Responses
 
 * ✅ 200 - OK, Successful login  
 
@@ -53,6 +52,8 @@
   "type": "OWNER"
 }
 ```
+
+## ⚠️ Error Responses
 
 * 400 - Missing fields or incorrect format
 * 401 - Incorrect credentials
