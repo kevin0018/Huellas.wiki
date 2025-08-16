@@ -37,7 +37,6 @@
 | email         | string        | 1         | Email                        |
 | type          | string        | 1         | Owner                        |
 
----
 
 ## 📡 Responses
 
