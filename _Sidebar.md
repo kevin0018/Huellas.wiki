@@ -8,5 +8,6 @@
     - [DeleteOwner](https://github.com/kevin0018/Huellas/wiki/DeleteOwner)
   - Pet
     - [MyPets](https://github.com/kevin0018/Huellas/wiki/MyPets)
+    - [MyPet](https://github.com/kevin0018/Huellas/wiki/MyPet)
     
 
