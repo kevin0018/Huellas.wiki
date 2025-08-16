@@ -19,7 +19,6 @@
 | password    | string    | 1     | Password     |
 | password confirmation | string| 1 |password confirmation |
 
----
 
 **Example Request Body**
 ```json
@@ -44,7 +43,6 @@
 | email      | string    | 1     | Email                     |
 | type       | string    | 1     | Owner                     |
 
----
 
 ## 📡 Responses
 
