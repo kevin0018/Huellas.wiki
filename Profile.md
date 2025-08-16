@@ -21,9 +21,9 @@
 | type       | string    | 1     | Owner                     |
 
 
-## 📡 Responses
+## ✅ Responses
 
-### **200 - OK**
+### * 200 - OK
 
 **Example Response**
 ```json
@@ -35,6 +35,8 @@
   "type": "OWNER"
 }
 ```
-### **404 - NOT FOUND**
+## ⚠️ Error Responses
+
+### * 404 - NOT FOUND
 
 
