@@ -1,4 +1,4 @@
-# ✏️ Edit Owner
+# ✏️ EDIT OWNER
 
 ---
 
