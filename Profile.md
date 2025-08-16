@@ -1,4 +1,4 @@
-# VIEW OWNER
+# PROFILE OWNER
 
 ---
 
