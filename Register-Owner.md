@@ -44,9 +44,9 @@
 | type       | string    | 1     | Owner                     |
 
 
-## 📡 Responses
+## ✅ Responses
 
-### **201 - CREATED**
+### * 201 - CREATED
 
 **Example Response**
 ```json
@@ -58,7 +58,9 @@
   "type": "OWNER"
 }
 ```
-### **400 - BAD REQUEST**
+## ⚠️ Error Responses
+
+### * 400 - BAD REQUEST
 
 | Rationale                                      | Error Code                     |
 |------------------------------------------------|---------------------------------|
