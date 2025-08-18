@@ -2,8 +2,8 @@
 
 | **Method**    | GET               |
 |---------------|------------------|
-| **Path**      | /my-pet/:id      |
-| **Full Path** | GET /my-pet/:id  |
+| **Path**      | /pet/:id      |
+| **Full Path** | GET /pet/:id  |
 
 ---
 
